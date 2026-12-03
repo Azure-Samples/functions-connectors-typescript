@@ -1,0 +1,17 @@
+# This descriptor drives template package creation in the packaging pipeline.
+schemaVersion: 1
+
+identity: Azure.Functions.Templates.PollingConnectorsTypeScript
+description: Create TypeScript Azure Functions apps that poll Office 365 and SharePoint.
+
+projects:
+  - name: Azure Functions Office 365 Polling Connector (TypeScript)
+    shortName: office365-connector-trigger-typescript
+    root: office365App/polling
+    stack: node
+    language: "TypeScript"
+  - name: Azure Functions SharePoint Polling Connector (TypeScript)
+    shortName: sharepoint-connector-trigger-typescript
+    root: sharepointApp/polling
+    stack: node
+    language: "TypeScript"
